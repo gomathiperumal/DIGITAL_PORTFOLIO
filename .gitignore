@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+original-html-backup/
+/public/Gomathi_Perumal_updatedResume.pdf
+/src/Gomathi_Perumal_updatedResume.pdf
+/public/Gomathi_Perumal_updatedResume.pdf
+/src/Gomathi_Perumal_updatedResume.pdf
